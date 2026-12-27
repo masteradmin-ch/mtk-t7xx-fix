@@ -55,7 +55,7 @@ sudo dnf install kernel-devel-$(uname -r) kernel-headers gcc make dkms vim-commo
 sudo grubby --update-kernel=ALL --args="iommu=pt"
 
 # 3. Clone this repo
-git clone https://github.com/someoneelse131/mtk-t7xx-fix.git
+git clone https://github.com/masteradmin-ch/mtk-t7xx-fix.git
 cd mtk-t7xx-fix
 
 # 4. Build, install, and reboot (one command does everything)
